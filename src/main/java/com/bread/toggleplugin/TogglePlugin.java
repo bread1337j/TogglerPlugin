@@ -31,8 +31,6 @@ public class TogglePlugin extends JavaPlugin {
         this.getCommandRegistry().registerCommand(new ToggleCommand());
         this.getCommandRegistry().registerCommand(new BlacklistCommand());
 
-        this.getEventRegistry().registerGlobal(PlayerReadyEvent.class, TestEvent::onPlayerReady);
-
         this.getEntityStoreRegistry().registerSystem(new CancelCraft(CraftRecipeEvent.Pre.class)); //ts does NOT work bro
         this.getEntityStoreRegistry().registerSystem(new CancelBreak(BreakBlockEvent.class));
         this.getEntityStoreRegistry().registerSystem(new CancelPlace());
